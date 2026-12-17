@@ -1,0 +1,7 @@
+{
+  "versionCode": 40,
+  "versionName": "3.22",
+  "url": "https://github.com/stevemburu402-ai/kuwa-updates/releases/download/v3.22/Kuwa-3.22.apk",
+  "notes": "Kuwa now tells you when a new version is out. Nothing about you is sent, and the app keeps working fully offline.",
+  "minCode": 0
+}
