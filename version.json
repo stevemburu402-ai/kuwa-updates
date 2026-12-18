@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "3.22",
-  "url": "https://github.com/stevemburu402-ai/kuwa-updates/releases/download/v3.22/Kuwa-3.22.apk",
-  "notes": "Kuwa now tells you when a new version is out. Nothing about you is sent, and the app keeps working fully offline.",
+  "versionCode": 41,
+  "versionName": "3.23",
+  "url": "https://github.com/stevemburu402-ai/kuwa-updates/releases/download/v3.23/Kuwa-3.23.apk",
+  "notes": "Fare and transport fixed: set a travel period and a time window for each trip. Kuwa takes only the fare payment made inside that window, never old payments, and asks only about the last few days.",
   "minCode": 0
 }
