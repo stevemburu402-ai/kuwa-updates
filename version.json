@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "3.25",
-  "url": "https://github.com/stevemburu402-ai/kuwa-updates/releases/download/v3.25/Kuwa-3.25.apk",
-  "notes": "Money: one figure, safe to spend today, everywhere. Bills, fare, debts and savings are kept back until your next payday, so paying rent no longer empties your day. Payday can be the first working day (holidays skipped) or your own pattern. Savings count once Kuwa sees them leave. A morning notification shows today's figure (you can turn it off). Money tabs: Today, Plan, Records, Insights.",
+  "versionCode": 45,
+  "versionName": "3.25.1",
+  "url": "https://github.com/stevemburu402-ai/kuwa-updates/releases/download/v3.25.1/Kuwa-3.25.1.apk",
+  "notes": "The \"Under today's budget\" habit now uses Money's safe-to-spend figure: it ticks when everyday spending stays within today's figure, and notes how much over when it doesn't. Bills, debts and savings don't count against it.",
   "minCode": 0
 }
