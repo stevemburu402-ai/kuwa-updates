@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "3.24",
-  "url": "https://github.com/stevemburu402-ai/kuwa-updates/releases/download/v3.24/Kuwa-3.24.apk",
-  "notes": "Habits: choose which days each habit is due (every day, weekdays, weekends or picked days); rest days never break a streak. Money: build the week's budget from your M-Pesa or Airtel Money balance, and log cash spending by hand (Kuwa can't see cash spent outside the phone).",
+  "versionCode": 44,
+  "versionName": "3.25",
+  "url": "https://github.com/stevemburu402-ai/kuwa-updates/releases/download/v3.25/Kuwa-3.25.apk",
+  "notes": "Money: one figure, safe to spend today, everywhere. Bills, fare, debts and savings are kept back until your next payday, so paying rent no longer empties your day. Payday can be the first working day (holidays skipped) or your own pattern. Savings count once Kuwa sees them leave. A morning notification shows today's figure (you can turn it off). Money tabs: Today, Plan, Records, Insights.",
   "minCode": 0
 }
