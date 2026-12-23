@@ -1,0 +1,34 @@
+name: Ship a Kuwa version
+on:
+  push:
+    branches: ['ship/**']
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Create the release with the APK
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          set -e
+          V=$(jq -r .versionName version.json)
+          test -f "Kuwa-$V.apk"
+          URL=$(jq -r .url version.json)
+          jq -r .notes version.json > notes.txt
+          gh release view "v$V" >/dev/null 2>&1 || gh release create "v$V" "Kuwa-$V.apk" --title "Kuwa $V" --notes-file notes.txt --target main
+          sleep 10
+          code=$(curl -sL -o /dev/null -w '%{http_code}' "$URL")
+          echo "Download check: $code"; test "$code" = 200
+      - name: Publish version.json to main (this is what prompts users)
+        run: |
+          set -e
+          V=$(jq -r .versionName version.json)
+          cp version.json /tmp/version.json
+          git config user.name "kuwa-ship"; git config user.email "actions@users.noreply.github.com"
+          git checkout -f -B main origin/main
+          cp /tmp/version.json version.json
+          git add version.json
+          git diff --cached --quiet || { git commit -m "Kuwa $V is out"; git push origin main; }
