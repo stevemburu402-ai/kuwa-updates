@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "3.26",
-  "url": "https://github.com/stevemburu402-ai/kuwa-updates/releases/download/v3.26/Kuwa-3.26.apk",
-  "notes": "Proper icons instead of emojis, everywhere in the app, with one icon for each thing on every page. Choose the look in Customise > Icons: Duotone tiles (the new default), Kuwa Line or Material Rounded. Your habits keep their icons; nothing else changes.",
+  "versionCode": 47,
+  "versionName": "3.27",
+  "url": "https://github.com/stevemburu402-ai/kuwa-updates/releases/download/v3.27/Kuwa-3.27.apk",
+  "notes": "Upload your own workout or study plan: get the template in Fitness, fill it in and upload it. Kuwa shows each day's sets, weights and plates, then asks afterwards whether you did it, so you never have to press Start. Study has a dated timetable with practice scores. A plain walk no longer ticks the Work out habit.",
   "minCode": 0
 }
